@@ -22,7 +22,7 @@ La durée affichée est une estimation, sans les changements d'outil ni les acc�
 Ouvrez un ticket sur [GitHub](https://github.com/FeBeSoft/c2d_to_nc/issues) ou écrivez à c2dtonc@fe-be.fr. Joignez si possible le projet `.c2d` et une capture de la fenêtre.
 
 <details>
-<summary><strong>🇬🇧 English — Troubleshooting</strong></summary>
+<summary><strong>🇬🇧 English - Troubleshooting</strong></summary>
 
 ## "… is not a Carbide Create project (.c2d)"
 

@@ -32,7 +32,7 @@ Si une tuile est rouge à cause d'une erreur bloquante (aucun parcours, vitesse 
 Le bouton soleil / lune en haut à droite bascule entre les thèmes sombre et clair.
 
 <details>
-<summary><strong>🇬🇧 English — Usage</strong></summary>
+<summary><strong>🇬🇧 English - Usage</strong></summary>
 
 ## 1. Open a project
 

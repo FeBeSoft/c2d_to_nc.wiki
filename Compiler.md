@@ -22,7 +22,7 @@ Chaque envoi sur GitHub est vérifié automatiquement (formatage, clippy, tests)
 Licence GPL-3.0-or-later.
 
 <details>
-<summary><strong>🇬🇧 English — Building</strong></summary>
+<summary><strong>🇬🇧 English - Building</strong></summary>
 
 c2d_to_nc is written in Rust (2024 edition). You need Rust 1.95 or newer and, on Windows, the MSVC build tools (Visual Studio Build Tools).
 

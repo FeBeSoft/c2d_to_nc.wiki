@@ -24,7 +24,7 @@ Au premier lancement, Windows SmartScreen peut afficher « éditeur inconnu » :
 Glisser un fichier `.c2d` directement sur l'icône de `c2d_to_nc.exe` (ou sur un raccourci du bureau) ouvre le projet dès le lancement.
 
 <details>
-<summary><strong>🇬🇧 English — Installation</strong></summary>
+<summary><strong>🇬🇧 English - Installation</strong></summary>
 
 ## Requirements
 

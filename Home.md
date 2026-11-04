@@ -20,7 +20,7 @@
 Outil indépendant, non affilié à Carbide 3D LLC. Carbide Create, Carbide Motion et Shapeoko sont des marques de Carbide 3D LLC.
 
 <details>
-<summary><strong>🇬🇧 English — Home</strong></summary>
+<summary><strong>🇬🇧 English - Home</strong></summary>
 
 **c2d_to_nc** opens a Carbide Create project (`.c2d`), checks its content at a glance and writes ready-to-run Grbl 1.1 G-code next to the project. This documentation explains how to install it, read the checks, choose output options and prepare the machine.
 

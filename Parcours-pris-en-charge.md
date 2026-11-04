@@ -25,7 +25,7 @@ Le G-code que Carbide Create range dans le projet est chiffré : c2d_to_nc ne l'
 - Seules les formes placées sur les calques d'un parcours actif sont usinées.
 
 <details>
-<summary><strong>🇬🇧 English — Supported toolpaths</strong></summary>
+<summary><strong>🇬🇧 English - Supported toolpaths</strong></summary>
 
 The G-code Carbide Create stores in the project is encrypted: c2d_to_nc doesn't use it and doesn't try to read it. It reads the design, tools and settings of each toolpath, and **recomputes the toolpaths** itself.
 

@@ -23,7 +23,7 @@
 Les attaches ne sont pas encore reproduites. Si la découpe traverse le brut, les pièces deviennent libres à la dernière passe : vissez-les sur le martyr, utilisez du ruban adhésif double face ou une table à dépression.
 
 <details>
-<summary><strong>🇬🇧 English — Before machining</strong></summary>
+<summary><strong>🇬🇧 English - Before machining</strong></summary>
 
 > [!WARNING]
 > c2d_to_nc is a test release. Wrong G-code can break a tool, damage a part or the machine. Always simulate before machining.

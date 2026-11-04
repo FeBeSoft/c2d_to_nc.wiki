@@ -32,7 +32,7 @@ Les avertissements du projet sont recopiés dans le G-code, en commentaires `ATT
 Le brut en beige, une couleur par opération, le dessin en gris et les déplacements rapides en pointillés. Il s'ouvre dans n'importe quel navigateur.
 
 <details>
-<summary><strong>🇬🇧 English — G-code files</strong></summary>
+<summary><strong>🇬🇧 English - G-code files</strong></summary>
 
 ## File names
 

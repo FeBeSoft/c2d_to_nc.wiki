@@ -36,7 +36,7 @@ Chaque tuile a un état, signalé par sa couleur et sa pastille :
 - Type de parcours pas encore géré : ignoré.
 
 <details>
-<summary><strong>🇬🇧 English — Checks</strong></summary>
+<summary><strong>🇬🇧 English - Checks</strong></summary>
 
 Each tile has a state, shown by its color and badge:
 

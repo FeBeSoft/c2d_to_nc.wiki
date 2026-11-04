@@ -10,7 +10,7 @@
 Téléchargements et notes détaillées : [Releases](https://github.com/FeBeSoft/c2d_to_nc/releases).
 
 <details>
-<summary><strong>🇬🇧 English — Releases</strong></summary>
+<summary><strong>🇬🇧 English - Releases</strong></summary>
 
 ## 0.1.0 - 4 November 2026 (test)
 
