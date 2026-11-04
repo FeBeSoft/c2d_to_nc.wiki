@@ -1,4 +1,4 @@
-## 0.1.0 — 4 novembre 2026 (test)
+## 0.1.0 - 4 novembre 2026 (test)
 
 - Première version publique, pour Windows 64 bits.
 - Ouverture des projets Carbide Create (`.c2d`) par glisser-déposer ou « Ouvrir… ».
@@ -12,7 +12,7 @@ Téléchargements et notes détaillées : [Releases](https://github.com/FeBeSoft
 <details>
 <summary><strong>🇬🇧 English — Releases</strong></summary>
 
-## 0.1.0 — 4 November 2026 (test)
+## 0.1.0 - 4 November 2026 (test)
 
 - First public release, for Windows 64-bit.
 - Open Carbide Create projects (`.c2d`) by drag and drop or "Open…".
