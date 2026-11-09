@@ -2,11 +2,12 @@
 
 | Option | Fichiers écrits |
 |---|---|
-| Un fichier par outil | `Projet - 1 - T302 - VCarve 1.nc`, `Projet - 2 - T102 - Drilling + Pocket + Cutout.nc`… dans l'ordre d'usinage. |
+| Un fichier par parcours (par défaut) | `Projet - 1 - T302 - VCarve 1.nc`, `Projet - 2 - T102 - Drilling Toolpath 1.nc`, `Projet - 3 - T102 - Cutout 1.nc`… dans l'ordre d'usinage. |
+| Un fichier par outil (option décochée) | `Projet - 1 - T302 - VCarve 1.nc`, `Projet - 2 - T102 - Drilling + Pocket + Cutout.nc`… |
 | Fichier unique (M0) | `Projet.nc` |
-| Aperçu SVG | `Projet - apercu.svg` en plus |
+| Aperçu SVG (par défaut) | `Projet - apercu.svg`, un `.svg` du même nom que chaque `.nc` (s'il y en a plusieurs) et `Projet - zones de bridage.svg` |
 
-Les parcours qui utilisent le même outil sont regroupés dans un même fichier, pour ne changer d'outil qu'une fois.
+Le numéro donne l'ordre d'usinage. Avec un fichier par parcours, quand un fichier suit un autre fait avec le même outil, son en-tête dit « Meme outil que le fichier precedent : ne rien demonter, ne pas refaire le zero ». Chaque fichier redémarre la broche et revient en X0 Y0 à la fin : on peut le lancer seul, le relancer, ou s'arrêter entre deux pour vérifier ou brider.
 
 ## Format
 
@@ -17,7 +18,7 @@ Les parcours qui utilisent le même outil sont regroupés dans un même fichier,
 
 ## Déroulement d'un fichier
 
-1. En-tête en commentaires : projet, outil, dimensions du brut, rappel du zéro.
+1. En-tête en commentaires : projet, numéro du fichier, outil, dimensions du brut, rappel du zéro (ou « même outil »).
 2. Montée à la hauteur de sécurité (la hauteur de retrait du projet, entre 2 et 50 mm).
 3. Mise en rotation de la broche (`M3 S…`), puis 2 secondes d'attente au premier démarrage.
 4. Usinage : approche rapide jusqu'à 1 mm au-dessus du brut, plongée à la vitesse de plongée, puis passes à la vitesse d'avance.
@@ -29,7 +30,7 @@ Les avertissements du projet sont recopiés dans le G-code, en commentaires `ATT
 
 <img src="https://raw.githubusercontent.com/FeBeSoft/c2d_to_nc/main/assets/screenshots/parcours.png" alt="Aperçu SVG des parcours recalculés" width="560">
 
-Le brut en beige, une couleur par opération, le dessin en gris et les déplacements rapides en pointillés. Il s'ouvre dans n'importe quel navigateur.
+Le brut en beige, une couleur par opération, le dessin en gris et les déplacements rapides en pointillés. Chaque fichier a aussi son propre aperçu. Ils s'ouvrent dans n'importe quel navigateur.
 
 <details>
 <summary><strong>🇬🇧 English - G-code files</strong></summary>
@@ -38,11 +39,12 @@ Le brut en beige, une couleur par opération, le dessin en gris et les déplacem
 
 | Option | Files written |
 |---|---|
-| One file per tool | `Project - 1 - T302 - VCarve 1.nc`, `Project - 2 - T102 - Drilling + Pocket + Cutout.nc`… in machining order. |
+| One file per toolpath (default) | `Project - 1 - T302 - VCarve 1.nc`, `Project - 2 - T102 - Drilling Toolpath 1.nc`, `Project - 3 - T102 - Cutout 1.nc`… in machining order. |
+| One file per tool (option unchecked) | `Project - 1 - T302 - VCarve 1.nc`, `Project - 2 - T102 - Drilling + Pocket + Cutout.nc`… |
 | Single file (M0) | `Project.nc` |
-| SVG preview | `Project - apercu.svg` in addition |
+| SVG preview (default) | `Project - apercu.svg`, one `.svg` named like each `.nc` (when there are several) and `Project - zones de bridage.svg` |
 
-Toolpaths using the same tool are grouped in the same file, so each tool is changed only once.
+The number gives the machining order. With one file per toolpath, when a file follows another one made with the same tool, its header says "Meme outil que le fichier precedent: ne rien demonter, ne pas refaire le zero" (same tool as the previous file: change nothing, do not redo the zero). Each file restarts the spindle and returns to X0 Y0 at the end: it can be run alone, run again, or you can stop between two files to check or clamp.
 
 ## Format
 
@@ -53,7 +55,7 @@ Toolpaths using the same tool are grouped in the same file, so each tool is chan
 
 ## What a file does
 
-1. Header comments: project, tool, stock size, zero reminder.
+1. Header comments: project, file number, tool, stock size, zero reminder (or "same tool").
 2. Rise to safe height (the project's retract height, between 2 and 50 mm).
 3. Spindle start (`M3 S…`), then a 2-second wait on first start.
 4. Machining: rapid approach down to 1 mm above the stock, plunge at plunge rate, then passes at feed rate.
@@ -65,6 +67,6 @@ Project warnings are copied into the G-code, as `ATTENTION` comments, at the sta
 
 <img src="https://raw.githubusercontent.com/FeBeSoft/c2d_to_nc/main/assets/screenshots/parcours.png" alt="SVG preview of the recomputed toolpaths" width="560">
 
-Stock in beige, one color per operation, the design in grey and rapid moves as dashed lines. It opens in any browser.
+Stock in beige, one color per operation, the design in grey and rapid moves as dashed lines. Each file also has its own preview. They open in any browser.
 
 </details>

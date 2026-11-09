@@ -8,6 +8,7 @@
 - [Utilisation](Utilisation) : ouvrir un projet, vérifier, exporter.
 - [Les vérifications](Verifications) : ce que signifie chaque tuile.
 - [Fichiers G-code](Fichiers-G-code) : ce qui est écrit, et comment.
+- [Analyse et zones de bridage](Analyse-et-bridage) : relire chaque fichier et savoir où brider.
 - [Parcours pris en charge](Parcours-pris-en-charge) : ce qui est recalculé, et les limites.
 - [Avant d'usiner](Avant-d-usiner) : zéro machine, changements d'outil, simulation.
 - [Dépannage](Depannage) : questions fréquentes.
@@ -32,6 +33,7 @@ Outil indépendant, non affilié à Carbide 3D LLC. Carbide Create, Carbide Moti
 - [Usage](Utilisation): open a project, check, export.
 - [Checks](Verifications): what each tile means.
 - [G-code files](Fichiers-G-code): what is written, and how.
+- [Analysis and clamping zones](Analyse-et-bridage): read back each file and know where to clamp.
 - [Supported toolpaths](Parcours-pris-en-charge): what is recomputed, and the limits.
 - [Before machining](Avant-d-usiner): machine zero, tool changes, simulation.
 - [Troubleshooting](Depannage): frequent questions.

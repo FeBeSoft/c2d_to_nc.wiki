@@ -5,6 +5,7 @@
 - [Utilisation](Utilisation)
 - [Les vérifications](Verifications)
 - [Fichiers G-code](Fichiers-G-code)
+- [Analyse et zones de bridage](Analyse-et-bridage)
 - [Parcours pris en charge](Parcours-pris-en-charge)
 - [Avant d'usiner](Avant-d-usiner)
 - [Dépannage](Depannage)
