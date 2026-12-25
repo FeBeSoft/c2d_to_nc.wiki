@@ -5,7 +5,7 @@ Chaque tuile a un état, signalé par sa couleur et sa pastille :
 | ✓ vert | Tout va bien. |
 | ! orange | Avertissement : l'export est possible, mais lisez le détail. |
 | ✕ rouge | Manquant ou erreur. Une erreur bloque l'export ; un manque (comme l'absence d'attaches) non. |
-| – gris | Rien de ce type dans le projet. |
+| - gris | Rien de ce type dans le projet. |
 
 ## Les huit tuiles
 
@@ -33,7 +33,7 @@ Chaque tuile a un état, signalé par sa couleur et sa pastille :
 - Rotation de broche non renseignée : pas de commande `M3`.
 - Le parcours descend plus d'1 mm sous le brut (martyr).
 - Une seule passe plus profonde que le diamètre de l'outil.
-- Type de parcours pas encore géré : ignoré.
+- Type de parcours non géré : ignoré.
 
 <details>
 <summary><strong>🇬🇧 English - Checks</strong></summary>
@@ -45,7 +45,7 @@ Each tile has a state, shown by its color and badge:
 | ✓ green | All good. |
 | ! orange | Warning: export is possible, but read the detail. |
 | ✕ red | Missing or error. An error blocks export; a missing item (such as no tabs) doesn't. |
-| – grey | Nothing of this kind in the project. |
+| - grey | Nothing of this kind in the project. |
 
 ## The eight tiles
 
@@ -73,6 +73,6 @@ Each tile has a state, shown by its color and badge:
 - Spindle speed not set: no `M3` command.
 - The toolpath goes more than 1 mm below the stock (spoilboard).
 - A single pass deeper than the tool diameter.
-- Toolpath type not supported yet: ignored.
+- Toolpath type not supported: ignored.
 
 </details>

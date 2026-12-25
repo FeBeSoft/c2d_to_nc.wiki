@@ -10,7 +10,7 @@ Une erreur bloquante est présente : la barre d'état en donne la raison, et la 
 
 - Il est désactivé dans Carbide Create.
 - Ses formes ne sont pas sur les calques choisis pour ce parcours.
-- Son type n'est pas encore pris en charge (voir [Parcours pris en charge](Parcours-pris-en-charge)).
+- Son type n'est pas pris en charge (voir [Parcours pris en charge](Parcours-pris-en-charge)).
 - Survolez les tuiles : un avertissement indique la raison.
 
 ## La durée réelle est différente
@@ -36,7 +36,7 @@ A blocking error is present: the status bar gives the reason, and the relevant t
 
 - It is disabled in Carbide Create.
 - Its shapes aren't on the layers selected for that toolpath.
-- Its type isn't supported yet (see [Supported toolpaths](Parcours-pris-en-charge)).
+- Its type isn't supported (see [Supported toolpaths](Parcours-pris-en-charge)).
 - Hover the tiles: a warning gives the reason.
 
 ## The real time is different

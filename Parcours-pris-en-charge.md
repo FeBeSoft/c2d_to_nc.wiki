@@ -10,7 +10,7 @@ Le G-code que Carbide Create range dans le projet est chiffré : c2d_to_nc ne l'
 | Attaches (tabs) | Non reproduites : un avertissement invite à brider les pièces. |
 | Autres types | Ignorés, avec un avertissement. |
 
-## Pas encore pris en charge
+## Non pris en charge
 
 - Attaches, rampes de plongée.
 - V-carve à profondeur variable.
@@ -39,7 +39,7 @@ The G-code Carbide Create stores in the project is encrypted: c2d_to_nc doesn't 
 | Tabs | Not reproduced: a warning reminds you to clamp the parts. |
 | Other types | Ignored, with a warning. |
 
-## Not supported yet
+## Not supported
 
 - Tabs, ramp plunges.
 - Variable-depth V-carve.

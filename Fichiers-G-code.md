@@ -3,7 +3,6 @@
 | Option | Fichiers écrits |
 |---|---|
 | Un fichier par parcours (par défaut) | `Projet - 1 - T302 - VCarve 1.nc`, `Projet - 2 - T102 - Drilling Toolpath 1.nc`, `Projet - 3 - T102 - Cutout 1.nc`… dans l'ordre d'usinage. |
-| Un fichier par outil (option décochée) | `Projet - 1 - T302 - VCarve 1.nc`, `Projet - 2 - T102 - Drilling + Pocket + Cutout.nc`… |
 | Fichier unique (M0) | `Projet.nc` |
 | Aperçu SVG (par défaut) | `Projet - apercu.svg`, un `.svg` du même nom que chaque `.nc` (s'il y en a plusieurs) et `Projet - zones de bridage.svg` |
 
@@ -13,7 +12,7 @@ Le numéro donne l'ordre d'usinage. Avec un fichier par parcours, quand un fichi
 
 - Grbl 1.1 standard, compatible grblHAL : Candle, Universal G-Code Sender, LaserGRBL, Carbide Motion…
 - Millimètres (`G21`), coordonnées absolues (`G90`), avance en mm/min (`G94`), plan XY (`G17`).
-- **ASCII strict** : Grbl prend certains octets accentués pour des commandes temps réel, même dans un commentaire. Les accents des commentaires sont donc retirés.
+- **ASCII strict** : Grbl prend certains octets accentués pour des commandes temps réel, même dans un commentaire. Les accents des commentaires sont donc retirés, comme les signes `!`, `~` et `?`, que Grbl prend aussi pour des ordres. Aucune ligne de commentaire ne dépasse 70 caractères.
 - Les arcs sont écrits en petits segments droits (pas de `G2` / `G3`), comme le fait Carbide Create.
 
 ## Déroulement d'un fichier
@@ -24,7 +23,7 @@ Le numéro donne l'ordre d'usinage. Avec un fichier par parcours, quand un fichi
 4. Usinage : approche rapide jusqu'à 1 mm au-dessus du brut, plongée à la vitesse de plongée, puis passes à la vitesse d'avance.
 5. Fin : montée à la hauteur de sécurité, arrêt de la broche (`M5`), retour au-dessus de X0 Y0, fin de programme (`M2`).
 
-Les avertissements du projet sont recopiés dans le G-code, en commentaires `ATTENTION`, au début de l'opération concernée.
+Dans un fichier unique, chaque changement d'outil arrête la broche, revient au-dessus de X0 Y0 et met la machine en pause (`M0`). À la reprise, l'outil remonte d'abord à la hauteur de sécurité, avant tout déplacement en X ou en Y. Les avertissements du projet sont recopiés dans le G-code, en commentaires `ATTENTION`, au début de l'opération concernée.
 
 ## Aperçu SVG
 
@@ -40,7 +39,6 @@ Le brut en beige, une couleur par opération, le dessin en gris et les déplacem
 | Option | Files written |
 |---|---|
 | One file per toolpath (default) | `Project - 1 - T302 - VCarve 1.nc`, `Project - 2 - T102 - Drilling Toolpath 1.nc`, `Project - 3 - T102 - Cutout 1.nc`… in machining order. |
-| One file per tool (option unchecked) | `Project - 1 - T302 - VCarve 1.nc`, `Project - 2 - T102 - Drilling + Pocket + Cutout.nc`… |
 | Single file (M0) | `Project.nc` |
 | SVG preview (default) | `Project - apercu.svg`, one `.svg` named like each `.nc` (when there are several) and `Project - zones de bridage.svg` |
 
@@ -50,7 +48,7 @@ The number gives the machining order. With one file per toolpath, when a file fo
 
 - Standard Grbl 1.1, grblHAL-compatible: Candle, Universal G-Code Sender, LaserGRBL, Carbide Motion…
 - Millimetres (`G21`), absolute coordinates (`G90`), feed in mm/min (`G94`), XY plane (`G17`).
-- **Strict ASCII**: Grbl treats some accented bytes as real-time commands, even inside a comment. Accents in comments are therefore removed.
+- **Strict ASCII**: Grbl treats some accented bytes as real-time commands, even inside a comment. Accents in comments are therefore removed, and so are `!`, `~` and `?`, which Grbl also takes as commands. No comment line is longer than 70 characters.
 - Arcs are written as small straight segments (no `G2` / `G3`), as Carbide Create does.
 
 ## What a file does
@@ -61,7 +59,7 @@ The number gives the machining order. With one file per toolpath, when a file fo
 4. Machining: rapid approach down to 1 mm above the stock, plunge at plunge rate, then passes at feed rate.
 5. End: rise to safe height, spindle stop (`M5`), return above X0 Y0, end of program (`M2`).
 
-Project warnings are copied into the G-code, as `ATTENTION` comments, at the start of the relevant operation.
+In a single file, each tool change stops the spindle, returns above X0 Y0 and pauses the machine (`M0`). On resume, the tool first rises to safe height, before any X or Y move. Project warnings are copied into the G-code, as `ATTENTION` comments, at the start of the relevant operation.
 
 ## SVG preview
 

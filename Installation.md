@@ -6,7 +6,7 @@
 
 ## Télécharger
 
-1. Téléchargez le zip de la dernière version : [c2d_to_nc pour Windows](https://github.com/FeBeSoft/c2d_to_nc/releases/download/v0.1.0/c2d_to_nc-0.1.0-windows-x64.zip) (toutes les versions : [Releases](https://github.com/FeBeSoft/c2d_to_nc/releases)).
+1. Téléchargez le zip de la dernière version : [c2d_to_nc pour Windows](https://github.com/FeBeSoft/c2d_to_nc/releases/download/v1.0.0/c2d_to_nc-1.0.0-windows-x64.zip) (toutes les versions : [Releases](https://github.com/FeBeSoft/c2d_to_nc/releases)).
 2. Clic droit sur le zip, **Extraire tout…**, puis choisissez un dossier (par exemple `Documents\c2d_to_nc`).
 3. Lancez `c2d_to_nc.exe`.
 
@@ -17,7 +17,7 @@ Le zip contient aussi `sample.c2d`, un projet d'exemple pour essayer sans risque
 Au premier lancement, Windows SmartScreen peut afficher « éditeur inconnu » : le programme n'est pas signé numériquement, comme beaucoup de logiciels libres. Cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
 
 > [!TIP]
-> Pour vérifier que le zip n'a pas été modifié, comparez son empreinte avec celle affichée sur la page de la version : `Get-FileHash .\c2d_to_nc-0.1.0-windows-x64.zip -Algorithm SHA256` dans PowerShell.
+> Pour vérifier que le zip n'a pas été modifié, comparez son empreinte avec celle affichée sur la page de la version : `Get-FileHash .\c2d_to_nc-1.0.0-windows-x64.zip -Algorithm SHA256` dans PowerShell.
 
 ## Raccourci pratique
 
@@ -34,7 +34,7 @@ Glisser un fichier `.c2d` directement sur l'icône de `c2d_to_nc.exe` (ou sur un
 
 ## Download
 
-1. Download the latest zip: [c2d_to_nc for Windows](https://github.com/FeBeSoft/c2d_to_nc/releases/download/v0.1.0/c2d_to_nc-0.1.0-windows-x64.zip) (all versions: [Releases](https://github.com/FeBeSoft/c2d_to_nc/releases)).
+1. Download the latest zip: [c2d_to_nc for Windows](https://github.com/FeBeSoft/c2d_to_nc/releases/download/v1.0.0/c2d_to_nc-1.0.0-windows-x64.zip) (all versions: [Releases](https://github.com/FeBeSoft/c2d_to_nc/releases)).
 2. Right-click the zip, **Extract All…**, then choose a folder (for example `Documents\c2d_to_nc`).
 3. Run `c2d_to_nc.exe`.
 
@@ -45,7 +45,7 @@ The zip also contains `sample.c2d`, a sample project to try safely, and `sample.
 On first launch, Windows SmartScreen may show "unknown publisher": the program isn't digitally signed, like many open-source tools. Click **More info**, then **Run anyway**.
 
 > [!TIP]
-> To check the zip wasn't altered, compare its fingerprint with the one shown on the release page: `Get-FileHash .\c2d_to_nc-0.1.0-windows-x64.zip -Algorithm SHA256` in PowerShell.
+> To check the zip wasn't altered, compare its fingerprint with the one shown on the release page: `Get-FileHash .\c2d_to_nc-1.0.0-windows-x64.zip -Algorithm SHA256` in PowerShell.
 
 ## Handy shortcut
 

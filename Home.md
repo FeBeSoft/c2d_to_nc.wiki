@@ -16,7 +16,7 @@
 - [Versions](Versions) : nouveautés de chaque version.
 
 > [!WARNING]
-> c2d_to_nc est en version de test (0.1.0). Vérifiez toujours le G-code dans un simulateur avant d'usiner.
+> Vérifiez toujours le G-code dans un simulateur avant d'usiner. La 1.0.0 est la version finale : c2d_to_nc n'évoluera normalement plus, [MakerCraft](https://makercraft.fe-be.fr) ouvre directement les projets `.c2d`.
 
 Outil indépendant, non affilié à Carbide 3D LLC. Carbide Create, Carbide Motion et Shapeoko sont des marques de Carbide 3D LLC.
 
@@ -41,7 +41,7 @@ Outil indépendant, non affilié à Carbide 3D LLC. Carbide Create, Carbide Moti
 - [Releases](Versions): what's new in each version.
 
 > [!WARNING]
-> c2d_to_nc is a test release (0.1.0). Always check the G-code in a simulator before machining.
+> Always check the G-code in a simulator before machining. 1.0.0 is the final version: c2d_to_nc is not expected to evolve further, [MakerCraft](https://makercraft.fe-be.fr) opens `.c2d` projects directly.
 
 Independent tool, not affiliated with Carbide 3D LLC. Carbide Create, Carbide Motion and Shapeoko are trademarks of Carbide 3D LLC.
 

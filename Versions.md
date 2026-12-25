@@ -1,9 +1,15 @@
-## 0.2.0 - en préparation
+## 1.0.0 - 25 décembre 2026 (version finale)
 
-- **Un fichier par parcours**, coché par défaut ; le fichier qui suit avec le même outil dit de ne pas refaire le zéro.
-- **Analyse avant export** : un onglet par fichier `.nc`, relu dans le G-code (zone, profondeurs, avances, durée, alertes, vue de dessus).
-- **Zones de bridage** : dessus, face et côté, hauteur maximale des brides, emplacements proposés ; schéma SVG à imprimer.
-- Aperçu SVG coché par défaut, avec un aperçu par fichier.
+c2d_to_nc n'évoluera normalement plus : [MakerCraft](https://makercraft.fe-be.fr) ouvre directement les projets `.c2d`. Cette version reste téléchargeable et utilisable telle quelle.
+
+- Nouvelle fenêtre en deux parties : le projet et la sortie à gauche, le bridage ou le fichier choisi à droite.
+- **Zones de bridage** en deux couleurs (libre, usinage ou passage). On saisit le débit ou les marges, les cotes et le point de départ suivent, sans changer les `.nc`.
+- **Un fichier par parcours** par défaut ; le fichier qui suit avec le même outil dit de ne pas refaire le zéro.
+- **Analyse avant export** du fichier choisi (zone, profondeurs, avances, durée, alertes, vue de dessus), ou lecture du `.nc` lui-même.
+- Aperçu SVG coché par défaut, avec un aperçu par fichier et le schéma des zones de bridage à imprimer.
+- **Fichier unique (M0)** : à la reprise après une pause, l'outil remonte avant tout déplacement en X ou en Y. La 0.1.0 ne le faisait pas : n'utilisez plus ses fichiers uniques, exportez-les de nouveau.
+- Les signes `!`, `~` et `?`, que Grbl prend pour des ordres, sont retirés des commentaires.
+- Fenêtre « À propos » : version, auteur, licence, RGPD, sources et contact.
 
 ## 0.1.0 - 4 novembre 2026 (test)
 
@@ -19,12 +25,18 @@ Téléchargements et notes détaillées : [Releases](https://github.com/FeBeSoft
 <details>
 <summary><strong>🇬🇧 English - Releases</strong></summary>
 
-## 0.2.0 - in progress
+## 1.0.0 - 25 December 2026 (final version)
 
-- **One file per toolpath**, on by default; the next file with the same tool says not to redo the zero.
-- **Analysis before export**: one tab per `.nc` file, read back from the G-code (area, depths, feeds, time, alerts, top view).
-- **Clamping zones**: top, front and side views, maximum clamp height, suggested spots; printable SVG diagram.
-- SVG preview on by default, with one preview per file.
+c2d_to_nc is not expected to evolve further: [MakerCraft](https://makercraft.fe-be.fr) opens `.c2d` projects directly. This version stays available and works on its own.
+
+- New two-part window: project and output on the left, clamping or the selected file on the right.
+- **Clamping zones** in two colours (free, machining or travel). Enter the stock size or the margins, the dimensions and start point follow, and the `.nc` files don't change.
+- **One file per toolpath** by default; the next file with the same tool says not to redo the zero.
+- **Analysis before export** of the selected file (area, depths, feeds, time, alerts, top view), or the `.nc` text itself.
+- SVG preview on by default, with one preview per file and a printable clamping diagram.
+- **Single file (M0)**: on resume after a pause, the tool rises before any X or Y move. 0.1.0 didn't do this: stop using its single files and export them again.
+- The `!`, `~` and `?` signs, which Grbl takes as commands, are removed from comments.
+- About window: version, author, license, privacy, sources and contact.
 
 ## 0.1.0 - 4 November 2026 (test)
 
